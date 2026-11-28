@@ -1,0 +1,7 @@
+<div class="list__item">
+  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
+    <h3 class="archive__item-title" itemprop="headline">{{ include.publication.title }}</h3>
+    <p itemprop="author">{{ include.publication.authors | markdownify }}</p>
+    <p class="page__meta">Published in <i>{{ include.publication.venue }}</i>, {{ include.publication.year }}{% if include.publication.first_author %} &middot; First author{% endif %}</p>
+  </article>
+</div>
